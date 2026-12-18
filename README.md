@@ -2,13 +2,13 @@
 
 An adjustable power supply powered by a laptop charger. Features knobs for changing the voltage and current limit, voltage and ampere meter, button to show the current limit on the meter. The circuit is fully analog and features no firmware or microcontroller.
 
-<img width="1237" height="860" alt="schematic" src="https://github.com/user-attachments/assets/e1461076-5935-4376-a9b0-28be66403d5d" />
+<img width="1237" height="881" alt="schematic" src="images/schematic.png" />
 
-<img width="755" height="611" alt="pcb" src="https://github.com/user-attachments/assets/0bc784c5-f4d1-4719-9ee5-6421344fd797" />
+<img width="755" height="602" alt="pcb" src="images/pcb.png" />
 
-<img width="982" height="779" alt="pcb_render_front" src="https://github.com/user-attachments/assets/f5844844-ad2b-4647-99df-499875fab8da" />
+<img width="982" height="747" alt="pcb_render_front" src="images/pcb_render_front.png" />
 
-<img width="1005" height="805" alt="pcb_render_back" src="https://github.com/user-attachments/assets/16eaa5f7-fba8-4129-ba6c-7dbc0e6d9098" />
+<img width="1005" height="735" alt="pcb_render_back" src="images/pcb_render_back.png" />
 
 <img width="1192" height="840" alt="enclosure" src="https://github.com/user-attachments/assets/b17de0fe-25d0-41c3-9638-fe555e1836e3" />
 
@@ -74,14 +74,14 @@ All electrical work was done in KiCad and all CAD work was done in Autodesk Fusi
 | [TAEJIN-HTC LM2576T-ADJ regulator](https://www.gme.cz/v/1519044/taejin-htc-korea-lm2576t-adj-vykonovy-spinany-regulatorstep-down) | 1 | GM Electronic | $2.31 | $2.31 |
 | [TALEMA DPO-3.0-100 inductor](https://www.gme.cz/v/1494058/talema-dpo-30-100-tlumivka) | 1 | GM Electronic | $3.07 | $3.07 |
 | [SB540 Schottky diode](https://www.gme.cz/v/1514436/sb540-yj-schottkyho-dioda) | 2 | GM Electronic | $0.45 | $0.90 |
-| [V7143 heatsink](https://www.gme.cz/v/1499787/v7143-black-chladic) | 1 | GM Electronic | $1.56 | $1.56 |
+| [V7110 heatsink](https://www.gme.cz/v/1498256/v7110-black-chladic) | 1 | GM Electronic | $0.61 | $0.61 |
 | [Infineon IRF9540N MOSFET](https://www.gme.cz/v/1493222/infineon-irf9540npbf-unipolarni-tranzistor) | 1 | GM Electronic | $0.61 | $0.61 |
 | [TL431ACZ reference](https://www.gme.cz/v/1493687/tl431acz) | 1 | GM Electronic | $0.28 | $0.28 |
 | [Capacitor 470 microFarad 35V](https://www.gme.cz/v/1486880/hitano-ce-470u-35v-hit-ecr-10x16-rm5-bulk-elektrolyticky-kondenzator) | 5 | GM Electronic | $0.18 | $0.90 |
 | [Capacitor 100 nanoFarad](https://www.gme.cz/v/1520318/ck-100n-50v-x7r-rm508-10-keramicky-kondenzator) | 8 | GM Electronic | $0.09 | $0.72 |
 | [Resistor 1 kiloohm 0207](https://www.gme.cz/v/1486228/gym-cym-rm-1k-06w-1-0207-metalizovany-rezistor) | 10 | GM Electronic | $0.09 | $0.90 |
 | [Resistor 10 kiloohm 0207](https://www.gme.cz/v/1494150/gym-cym-rm-10k-06w-1-0207-metalizovany-rezistor) | 10 | GM Electronic | $0.09 | $0.90 |
-| [Shunt resistor 0.1 ohm 3W](https://www.gme.cz/v/1486965/hitano-rd-0r1-3w-5-0617-dratovy-rezistor) | 4 | GM Electronic | $0.22 | $0.88 |
+| [Shunt resistor 0.1 ohm 2W](https://www.gme.cz/v/1486964/hitano-rd-0r1-2w-5-dratovy-rezistor) | 4 | GM Electronic | $0.22 | $0.88 |
 | [Texas Instruments LM324N op-amp](https://www.gme.cz/v/1490186/texas-instruments-lm324n) | 1 | GM Electronic | $0.42 | $0.42 |
 | [10 kiloohm potentiometer](https://www.gme.cz/v/1494596/pc1623nbk010-potenciometr) | 2 | GM Electronic | $1.04 | $2.08 |
 | [Green LED 3mm](https://www.gme.cz/v/1492964/bright-led-bl-b2141-l-led-3mm-zelena) | 1 | GM Electronic | $0.17 | $0.17 |
@@ -94,9 +94,9 @@ All electrical work was done in KiCad and all CAD work was done in Autodesk Fusi
 | [DS-026A DC jack 5.5/2.5](https://www.gme.cz/v/1498554/ds-026a-dc-konektor-55-25) | 1 | GM Electronic | $1.04 | $1.04 |
 | [M3x10 screw](https://www.gme.cz/v/1511747/wurth-skm3x10-ocelovy-sroub-m3x10mm-phillips-valcova-hlava-pozinkovany) | 5 | GM Electronic | $0.14 | $0.70 |
 | [M3 nut](https://www.gme.cz/v/1511808/wurth-skm3k-matice-m3) | 1 | GM Electronic | $0.03 | $0.03 |
-| **Parts subtotal** | | | | **$27.33** |
+| **Parts subtotal** | | | | **$26.38** |
 | Shipping (estimate) | | | | $11.00 |
-| **Total** | | | | **$38.33** |
+| **Total** | | | | **$37.38** |
 
 I already own the laptop charger so I am not including it. The order quantities are a bit higher somewhere as GM Electronic has minimum order quantities. I will do 3D printing at school. The total exceeds tier 1 so I will cover the rest.
 
@@ -110,15 +110,14 @@ I already own the laptop charger so I am not including it. The order quantities 
 ## Assembly
 
 1) Order the PCB from JLCPCB using the gerbers.
-2) Some back side parts sit underneath the potentiometers. Solder these first and cut their legs short.
-3) Before soldering the SHOW LIMIT button, check it with a multimeter. Make sure the middle pin connects to the outer pin when it's not pressed. If not, rotate the button 180 degrees.
-4) Solder the rest of the back side (resistors, capacitors (watch polarity), diodes, TL431, LM324, MOSFET, fuse, inductor, input screw terminal).
-5) Screw the LM2576 to the heatsink using the M3 screw and nut, then solder it.
-6) Put a piece of electrical tape on the bottom of each potentiometer so its metal tabs can't touch solder joints below it. Then solder the pots, toggle switch, button, LEDs, output terminal on the front side of the PCB.
-7) Cut the plugs off the meter's wires and solder them to the 5 meter pads. From pad 1, solder thin red, thin black, thin yellow, thick red, thick black. Check against datasheet/leaflet. Then clip the meter into the cutout.
-8) Glue the 12mm feet under the meter side and 4mm feet under the knob side.
-9) Mount the DC jack in the back wall of the tray. Drill it bigger if needed. Wire it to the input terminal. Center pin is positive.
-10) Put the PCB in the tray and screw it down. Press the knobs onto the potentiometers.
+2) Before soldering the SHOW LIMIT button, check it with a multimeter. Make sure the middle pin connects to the outer pin when it's not pressed. If not, rotate the button 180 degrees.
+3) Solder the rest of the back side (resistors, capacitors (watch polarity), diodes, TL431, LM324, MOSFET, fuse, inductor, input screw terminal).
+4) Screw the LM2576 to the heatsink using the M3 screw and nut, then solder it.
+5) Put the pots in from the back side so the shaft sticks out the front, then screw the nuts on from the front. Their pins only poke out a little, so solder them from the front with plenty of solder. Then solder the toggle switch, button, LEDs, output terminal on the front side of the PCB.
+6) Cut the plugs off the meter's wires and solder them to the 5 meter pads. From pad 1, solder thin red, thin black, thin yellow, thick red, thick black. Check against datasheet/leaflet. Then clip the meter into the cutout.
+7) Glue the 12mm feet under the meter side and 4mm feet under the knob side.
+8) Mount the DC jack in the back wall of the tray. Drill it bigger if needed. Wire it to the input terminal. Center pin is positive.
+9) Put the PCB in the tray and screw it down. Press the knobs onto the potentiometers.
 
 ## Usage
 

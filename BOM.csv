@@ -2,7 +2,7 @@ Item,Qty,Supplier,Cost/item,Total Cost,link
 TAEJIN-HTC LM2576T-ADJ,1,GM Electronic,$2.31,$2.31,https://www.gme.cz/v/1519044/taejin-htc-korea-lm2576t-adj-vykonovy-spinany-regulatorstep-down
 TALEMA DPO-3.0-100,1,GM Electronic,$3.07,$3.07,https://www.gme.cz/v/1494058/talema-dpo-30-100-tlumivka
 SB540 YJ Schottky,2,GM Electronic,$0.45,$0.90,https://www.gme.cz/v/1514436/sb540-yj-schottkyho-dioda
-V7143 BLACK heatsink,1,GM Electronic,$1.56,$1.56,https://www.gme.cz/v/1499787/v7143-black-chladic
+V7110 BLACK heatsink,1,GM Electronic,$0.61,$0.61,https://www.gme.cz/v/1498256/v7110-black-chladic
 INFINEON IRF9540NPBF,1,GM Electronic,$0.61,$0.61,https://www.gme.cz/v/1493222/infineon-irf9540npbf-unipolarni-tranzistor
 TL431ACZ,1,GM Electronic,$0.28,$0.28,https://www.gme.cz/v/1493687/tl431acz
 HITANO CE 470u/35V 10x16,5,GM Electronic,$0.18,$0.90,https://www.gme.cz/v/1486880/hitano-ce-470u-35v-hit-ecr-10x16-rm5-bulk-elektrolyticky-kondenzator
@@ -10,7 +10,7 @@ HITANO CE 470u/35V 10x16,5,GM Electronic,$0.18,$0.90,https://www.gme.cz/v/148688
 "GYM/CYM RM 1k 0,6W 1% 0207",10,GM Electronic,$0.09,$0.90,https://www.gme.cz/v/1486228/gym-cym-rm-1k-06w-1-0207-metalizovany-rezistor
 "GYM/CYM RM 10k 0,6W 1% 0207",10,GM Electronic,$0.09,$0.90,https://www.gme.cz/v/1494150/gym-cym-rm-10k-06w-1-0207-metalizovany-rezistor
 TEXAS INSTRUMENTS LM324N,1,GM Electronic,$0.42,$0.42,https://www.gme.cz/v/1490186/texas-instruments-lm324n
-HITANO RD 0R1 3W 0617,4,GM Electronic,$0.22,$0.88,https://www.gme.cz/v/1486965/hitano-rd-0r1-3w-5-0617-dratovy-rezistor
+HITANO RD 0R1 2W,4,GM Electronic,$0.22,$0.88,https://www.gme.cz/v/1486964/hitano-rd-0r1-2w-5-dratovy-rezistor
 PC1623NBK010 10 kiloohm potentiometer,2,GM Electronic,$1.04,$2.08,https://www.gme.cz/v/1494596/pc1623nbk010-potenciometr
 BRIGHT LED BL-B2141-L green,1,GM Electronic,$0.17,$0.17,https://www.gme.cz/v/1492964/bright-led-bl-b2141-l-led-3mm-zelena
 BRIGHT LED BL-B5141-L red,1,GM Electronic,$0.17,$0.17,https://www.gme.cz/v/1492965/bright-led-bl-b5141-l-led-3mm-cervena

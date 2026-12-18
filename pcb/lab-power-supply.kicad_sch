@@ -4944,7 +4944,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Piher_PC-16_Single_Vertical"
+		(property "Footprint" "lab-power-supply:Potentiometer_WH148-1A-5_BackMount"
 			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -6951,7 +6951,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Piher_PC-16_Single_Vertical"
+		(property "Footprint" "lab-power-supply:Potentiometer_WH148-1A-5_BackMount"
 			(at 367.03 53.34 0)
 			(hide yes)
 			(show_name no)
